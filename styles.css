@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+      font-family: "Poppins", sans-serif;
+      font-size: 15px;
+}
+
+.main {
+    max-width: 280px;
+    display:grid;
+    justify-items: center;
+    text-align: center;
+    align-items: center;;
+}
+
+.headerTitle, .headerDesc {
+    color: hsl(212, 6%, 44%);
+}
+
+.headerTitle {
+    font-weight: 200;
+    font-size: 1.5rem;
+}
+
+.headerSubtitle {
+    color: hsl(234, 12%, 34%);
+    font-weight: 400;
+    font-size: 1.5rem;    
+    margin-bottom: 10px;
+}
+
+.supervisorCard {
+    width: 350px;
+    height: 240px;
+    box-shadow: 1px 10px 10px rgba(0, 0, 0, 0.1);
+    border-top: 10px solid hsl(180, 62%, 55%);
+    border-radius: 5px;
+    padding: 20px;
+    margin: 40px 20px 20px 20px;
+    position: relative;
+    color:hsl(212, 6%, 44%)
+}
+
+.supervisorImg {
+    position: absolute;
+    bottom: 30px;
+    right: 20px;
+}
+
+.teamBuilderCard {
+    width: 350px;
+    height: 240px;
+    box-shadow: 1px 10px 10px rgba(0, 0, 0, 0.1);
+    border-top: 10px solid hsl(0, 78%, 62%);
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    position: relative;
+    color:hsl(212, 6%, 44%)
+}
+
+.teamBuilderImg {
+    position: absolute;
+    bottom: 30px;
+    right: 20px;
+}
+
+.karmaCard {
+    width: 350px;
+    height: 240px;
+    box-shadow: 1px 10px 10px rgba(0, 0, 0, 0.1);
+    border-top: 10px solid hsl(34, 97%, 64%);
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    position: relative;
+    color:hsl(212, 6%, 44%)
+}
+
+.karmaImg {
+    position: absolute;
+    bottom: 30px;
+    right: 20px;
+}
+
+.calculatorCard {
+    width: 350px;
+    height: 240px;
+    box-shadow: 1px 10px 10px rgba(0, 0, 0, 0.1);
+    border-top: 10px solid hsl(212, 86%, 64%);
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    position: relative;
+    color:hsl(212, 6%, 44%)
+}
+
+.calculatorImg {
+    position: absolute;
+    bottom: 30px;
+    right: 20px;
+}
+
+.cardTitle {
+    color: hsl(234, 12%, 34%);
+    margin-bottom: 0.5rem;
+}
